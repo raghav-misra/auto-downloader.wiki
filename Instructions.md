@@ -29,7 +29,7 @@ AutoUpdate.Update(Uri InfoFileURL, Decimal CurrentVersion, String DownloadFileNa
 * CurrentVersion is the version of the current assembly on the computer.
 * DownloadFileName is the name of the file that will be downloaded (make sure to add the file type).
 ___
-## Using The Code - VB.NET:
+## Using The Code Version - VB.NET:
 > At The Top:
 ```vb.net
 Imports AutoDownloader
